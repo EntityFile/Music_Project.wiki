@@ -122,6 +122,58 @@
 		]
 }
 </pre>
-
+<pre>{
+	"kind": "youtube#searchListResponse",
+	"etag": "\"XpPGQXPnxQJhLgs6enD_n8JR4Qk/DsDBeyV57t9JOD7Xi22h0NnmhuA\"",
+	"nextPageToken": "CBkQAA",
+	"regionCode": "UA",
+	"pageInfo": 
+		{
+			"totalResults": 8434,
+			"resultsPerPage": 25
+ 		},
+ 	"items":
+		[
+		{
+			"kind": "youtube#searchResult",
+  			"etag": "\"XpPGQXPnxQJhLgs6enD_n8JR4Qk/6nenHyOkd639yw1HQ4kQ_PPRLkk\"",
+  			"id":
+				{
+  					"kind": "youtube#video",
+    					"videoId": "--Wokwe4-i0"
+   				},
+   			"snippet": 
+				{
+ 					"publishedAt": "2013-02-27T22:00:26.000Z",
+    					"channelId": "UCjJ-oj2aJTINILYLDv2MFEQ",
+    					"title": "Океан Ельзи - Обійми (2013, official video)",
+    					"description": "\"Обійми\" Океан Ельзи (с) 2013 iTunes https://apple.co/2Fb7etz Deezer http://bit.ly/2HmUCFQ Google Play https://goo.gl/74UUZk Spotify https://spoti.fi/2K8lve8 ...",
+    					"thumbnails": 
+						{
+     							"default": 
+								{
+    									"url": "https://i.ytimg.com/vi/--Wokwe4-i0/default.jpg",
+    									"width": 120,
+      									"height": 90
+     								},
+     							"medium": 
+								{
+      									"url": "https://i.ytimg.com/vi/--Wokwe4-i0/mqdefault.jpg",
+      									"width": 320,
+    									"height": 180
+    								},
+   							"high": 
+								{
+							      		"url": "https://i.ytimg.com/vi/--Wokwe4-i0/hqdefault.jpg",
+      									"width": 480,
+      									"height": 360
+   								}
+   						},
+    					"channelTitle": "Океан Ельзи",
+    					"liveBroadcastContent": "none"
+   				}
+  		}
+		]
+}</pre>
 <pre></pre>
 ===Опис можливостей модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
