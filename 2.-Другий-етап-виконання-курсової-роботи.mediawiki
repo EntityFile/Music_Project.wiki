@@ -122,6 +122,7 @@
 		]
 }
 </pre>
+::* Приклад JSON файлу з даними з YouTube(лише перший результат пошуку)
 <pre>{
 	"kind": "youtube#searchListResponse",
 	"etag": "\"XpPGQXPnxQJhLgs6enD_n8JR4Qk/DsDBeyV57t9JOD7Xi22h0NnmhuA\"",
