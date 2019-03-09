@@ -189,5 +189,8 @@
 #* Опис можливостей:
 #** Модуль визначає стандартний інтерфейс для розбиття URL посилання на компоненти(addresing scheme, network location, path etc.), для поєднання цих компонент назад у URL посилання та перетворення "відносного URL" в "базовий URL"
 #* Список функцій:
-#** quote(line) - Перетворення спеціальних символів в line(Для iri ro uri conventer'а)
-#** urlsplit(line) - Перетворення URL в tuple по певним компонентах urlilb.parse 
+#** quote(line) - Перетворення спеціальних символів в line (Для iri ro uri conventer'а)
+#** urlsplit(line) - Перетворення URL в tuple по певним компонентах urlilb.parse (Для iri ro uri conventer'а) 
+#** urlunsplit(scheme, netlog, path, query, fragment) - Перетворення вихідних даних urlsplit назад до URL посилання (Для iri ro uri conventer'а)
+# json
+
