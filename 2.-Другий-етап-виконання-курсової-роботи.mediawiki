@@ -80,6 +80,49 @@
 </pre>
 3. Запит на створення сторінки з інформацією
 ::* Приклад JSON файлу з даними з iTunes(лише перший результат пошуку)
-<pre></pre>
+<pre>
+
+
+{
+
+	"resultCount":50,
+	"results":
+		[		
+		{
+			"wrapperType":"track",
+			"kind":"song",
+			"artistId":262836961,
+			"collectionId":1051394208,
+			"trackId":1051394215,
+			"artistName":"Adele",
+			"collectionName":"25",
+			"trackName":"Hello",
+			"collectionCensoredName":"25",
+			"trackCensoredName":"Hello",
+			"artistViewUrl":"https://itunes.apple.com/us/artist/adele/262836961?uo=4",	
+			"collectionViewUrl":"https://itunes.apple.com/us/album/hello/1051394208?i=1051394215&uo=4",
+			"trackViewUrl":"https://itunes.apple.com/us/album/hello/1051394208?i=1051394215&uo=4",			
+			"previewUrl":"https://audio-ssl.itunes.apple.com/apple-assets-us-std-000001/Music6/v4/68/34/f1/6834f1f8-8fdb-4247-492a-c0caea580082/mzaf_3920281300599106672.plus.aac.p.m4a",
+			"artworkUrl30":"https://is5-ssl.mzstatic.com/image/thumb/Music6/v4/8c/91/5d/8c915d9b-d9e4-f735-1b91-81ca1b6e6312/source/30x30bb.jpg",	
+			"artworkUrl60":"https://is5-ssl.mzstatic.com/image/thumb/Music6/v4/8c/91/5d/8c915d9b-d9e4-f735-1b91-81ca1b6e6312/source/60x60bb.jpg",
+			"artworkUrl100":"https://is5-ssl.mzstatic.com/image/thumb/Music6/v4/8c/91/5d/8c915d9b-d9e4-f735-1b91-81ca1b6e6312/source/100x100bb.jpg",	
+			"collectionPrice":10.99,
+			"trackPrice":1.29,
+			"releaseDate":"2015-10-23T07:00:00Z",
+			"collectionExplicitness":"notExplicit",
+			"trackExplicitness":"notExplicit",
+			"discCount":1,
+			"discNumber":1,
+			"trackCount":11,
+			"trackNumber":1,
+			"trackTimeMillis":295502,
+			"country":"USA",
+			"currency":"USD",
+			"primaryGenreName":"Pop",
+			"isStreamable":true
+		}
+		]
+}
+</pre>
 <pre></pre>
 ===Опис можливостей модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
