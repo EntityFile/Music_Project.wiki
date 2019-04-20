@@ -61,5 +61,6 @@
 '''Діаграми:'''
 # Діаграма класів:
 [[https://user-images.githubusercontent.com/47143799/56461717-0b8a6280-63c0-11e9-89e4-df37215bab6e.png]]
+
 2. Діаграма ADT:
 [[https://user-images.githubusercontent.com/47143799/56461750-83588d00-63c0-11e9-9ae7-902d1eeb2c73.png]]
