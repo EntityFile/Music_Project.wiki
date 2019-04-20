@@ -28,7 +28,7 @@
 ** Викликає update_clipboard 
 ** Очищує плейлист
 ** return: поточний стан буфера обміну(після його зміни)
-* '__setitem__'(self, index, song):
+* _setitem_(self, index, song):
 ** Викликає update_clipboard
 ** Замінює поточну пісню на позиції index на song
 ** return: None
