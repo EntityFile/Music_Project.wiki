@@ -56,3 +56,8 @@
 ** Викликає update_clipboard
 ** Міняє дві пісні, які знаходяться на позиціях index1 та index2, місцями
 ** return: None
+Приклад використання PlayList ADT наведений в теці ADT_test з потрібними для цього модулями
+<pre></pre>
+'''Діаграми:'''
+# Діаграма класів:
+![Classes Diagram](https://user-images.githubusercontent.com/47143799/56461705-d8e06a00-63bf-11e9-8f94-86cb3cdb7438.png)
