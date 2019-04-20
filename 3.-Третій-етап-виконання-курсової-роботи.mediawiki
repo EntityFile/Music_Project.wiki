@@ -60,4 +60,4 @@
 <pre></pre>
 '''Діаграми:'''
 # Діаграма класів:
-![Classes Diagram (1)](https://user-images.githubusercontent.com/47143799/56461717-0b8a6280-63c0-11e9-89e4-df37215bab6e.png)
+[[(https://user-images.githubusercontent.com/47143799/56461717-0b8a6280-63c0-11e9-89e4-df37215bab6e.png)]]
