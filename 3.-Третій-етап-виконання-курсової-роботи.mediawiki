@@ -22,7 +22,7 @@
 * length(self):
 ** return: кількість пісень в плейлисті
 * update_clipboard(self):
-** Змінює стан буферу обміну до поточного стану плейлиста
+** Зберігає поточний стан плейлиста
 ** return: None
 * clear(self):
 ** Викликає update_clipboard 
@@ -38,3 +38,21 @@
 ** return:
 :::# True, якщо пісня song є в плейлисті
 :::# Flase, якщо пісні song немає в плейлисті
+* add(self, song):
+** Додає трек song на кінець плейлиста
+** return: None
+* pull_back(self):
+** Змінює стан плейлиста до стану в буфері обміну
+** return: None
+* _str_(self):
+** Виводить на екран плейлист
+* print_clipboard(self):
+** return: зручне подання плейлиста, який є в буфері обміну
+* remove(self, index):
+** Викликає update_clipboard
+** Видаляє пісню на позиції index
+** return: видалена пісня
+* change_position(self, index1, index2):
+** Викликає update_clipboard
+** Міняє дві пісні, які знаходяться на позиціях index1 та index2, місцями
+** return: None
