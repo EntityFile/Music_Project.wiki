@@ -25,43 +25,43 @@
 # Здійснення зручних і швидких операцій над даними 
 ----------------
 '''Його функціонал по методах:'''
-* _init_(self):
+* <code>__init__(self)</code>:
 ** Створення пустого списку пісень
 ** Створення пустого буферу обміну
-* length(self):
+* <code>length(self)</code>:
 ** return: кількість пісень в плейлисті
-* update_clipboard(self):
+* <code>update_clipboard(self)</code>:
 ** Зберігає поточний стан плейлиста
 ** return: None
-* clear(self):
+* <code>clear(self)</code>:
 ** Викликає update_clipboard 
 ** Очищує плейлист
 ** return: поточний стан буфера обміну(після його зміни)
-* _setitem_(self, index, song):
+* <code>__setitem__(self, index, song)</code>:
 ** Викликає update_clipboard
 ** Замінює поточну пісню на позиції index на song
 ** return: None
-* _getitem_(self, index):
+* <code>__getitem__(self, index)</code>:
 ** return: пісня з плейлиста, яка знаходиться на позиції index
-* _contains_(self, song):
+* <code>__contains__(self, song)</code>:
 ** return:
 :::# True, якщо пісня song є в плейлисті
 :::# Flase, якщо пісні song немає в плейлисті
-* add(self, song):
+* <code>add(self, song)</code>:
 ** Додає трек song на кінець плейлиста
 ** return: None
-* pull_back(self):
+* <code>pull_back(self)</code>:
 ** Змінює стан плейлиста до стану в буфері обміну
 ** return: None
-* <pre>__str__</pre>(self):
+* <code>__str__(self)</code>:
 ** Виводить на екран плейлист
-* print_clipboard(self):
+* <code>print_clipboard(self)</code>:
 ** return: зручне подання плейлиста, який є в буфері обміну
-* remove(self, index):
+* <code>remove(self, index)</code>:
 ** Викликає update_clipboard
 ** Видаляє пісню на позиції index
 ** return: видалена пісня
-* change_position(self, index1, index2):
+* <code>change_position(self, index1, index2)</code>:
 ** Викликає update_clipboard
 ** Міняє дві пісні, які знаходяться на позиціях index1 та index2, місцями
 ** return: None
