@@ -7,4 +7,16 @@
 * Blacklist - Чорний список, який відіграє роль фільтру 
 ===Опис результатів обчислювальних експериментів===
 Якщо ввести рядок 'hello', то програма згенерує наступний список треків та запропонує варіанти роботи з ним.
+1 Adele : Hello
+2 Lionel Richie : Hello
+3 HELLO : New York Groove
+4 Martin Solveig & Dragonette : Hello
+5 HELLO : Tell Him
+6 Karmin : Brokenhearted
+7 J. Cole : Hello
+8 HELLO : Teenage Revolution
+9 HELLO : Keep Us Off the Streets
+10 HELLO : Another School Day
+...
+
  
